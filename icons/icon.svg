@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#faf6ee"/>
+  <circle cx="256" cy="256" r="205" fill="#f1e7d3"/>
+  <defs>
+    <clipPath id="cover">
+      <rect x="116" y="96" width="280" height="320" rx="26"/>
+    </clipPath>
+  </defs>
+  <!-- notebook shadow -->
+  <rect x="124" y="106" width="280" height="320" rx="26" fill="#ddd0b8"/>
+  <!-- cover -->
+  <rect x="116" y="96" width="280" height="320" rx="26" fill="#fdfaf2"/>
+  <g clip-path="url(#cover)">
+    <!-- sun -->
+    <circle cx="322" cy="172" r="43" fill="#b84a39"/>
+    <!-- far mountains -->
+    <polygon points="150,416 150,300 232,208 296,282 344,232 396,292 396,416" fill="#b3a284"/>
+    <!-- near mountains -->
+    <polygon points="150,416 150,336 240,248 312,330 356,286 396,326 396,416" fill="#8a7a5c"/>
+    <!-- winding road -->
+    <path d="M262,416 C300,382 330,368 318,338 C306,308 262,300 256,274 C252,256 262,244 262,232" fill="none" stroke="#fdfaf2" stroke-width="34" stroke-linecap="round"/>
+    <path d="M262,416 C300,382 330,368 318,338 C306,308 262,300 256,274 C252,256 262,244 262,232" fill="none" stroke="#b84a39" stroke-width="5" stroke-dasharray="9 9" stroke-linecap="round"/>
+    <!-- spine -->
+    <rect x="116" y="96" width="46" height="320" fill="#b84a39"/>
+    <rect x="156" y="96" width="6" height="320" fill="#9c3d2f"/>
+    <circle cx="139" cy="152" r="9" fill="#fdfaf2"/>
+    <circle cx="139" cy="256" r="9" fill="#fdfaf2"/>
+    <circle cx="139" cy="360" r="9" fill="#fdfaf2"/>
+  </g>
+  <rect x="116" y="96" width="280" height="320" rx="26" fill="none" stroke="#cbbfa4" stroke-width="3"/>
+  <!-- bookmark ribbon -->
+  <polygon points="350,398 378,398 378,454 364,440 350,454" fill="#b84a39"/>
+</svg>
