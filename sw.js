@@ -1,6 +1,6 @@
-// 家族旅行ネタ帳 service worker（v17）
+// 家族旅行ネタ帳 service worker（v18）
 // ネットワーク優先：オンライン時は常に最新版を取得し、失敗時のみキャッシュを使う。
-const CACHE_NAME = "family-trip-notebook-v17";
+const CACHE_NAME = "family-trip-notebook-v18";
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();
